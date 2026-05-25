@@ -5,3 +5,4 @@
 - [ ] add examples to the readme
 - [ ] performance pass
 - [ ] refactor into modules
+- [ ] add plots of the training curve
