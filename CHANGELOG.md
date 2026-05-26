@@ -3,3 +3,4 @@
 - polish hyperparameters
 - polish input parsing
 - adjust logging
+- fix config handling
