@@ -4,3 +4,4 @@
 - seeded runs to make results reproducible
 - sketched v2 of the interface on paper
 - edge case: empty input used to crash, fixed
+- renamed things until the code read like a sentence
