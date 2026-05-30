@@ -7,3 +7,4 @@
 - [ ] refactor into modules
 - [ ] add plots of the training curve
 - [ ] add colors to output
+- [ ] better error messages
