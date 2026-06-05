@@ -9,3 +9,4 @@
 - simplify startup flow
 - refine output formatting
 - rework hyperparameters
+- clean up validation
