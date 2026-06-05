@@ -7,3 +7,4 @@
 - adjust validation
 - simplify validation
 - simplify startup flow
+- refine output formatting
