@@ -5,3 +5,4 @@
 - adjust logging
 - fix config handling
 - adjust validation
+- simplify validation
