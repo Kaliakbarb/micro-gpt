@@ -6,3 +6,4 @@
 - fix config handling
 - adjust validation
 - simplify validation
+- simplify startup flow
