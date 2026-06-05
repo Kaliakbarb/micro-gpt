@@ -8,3 +8,4 @@
 - simplify validation
 - simplify startup flow
 - refine output formatting
+- rework hyperparameters
