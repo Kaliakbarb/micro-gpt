@@ -8,3 +8,4 @@
 - profiled the slow path, einsum was the win
 - removed dead code left from the prototype
 - wrote down ideas from a paper I skimmed today
+- normalization details matter way more than expected
