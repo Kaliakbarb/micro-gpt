@@ -13,3 +13,4 @@
 - improve hyperparameters
 - simplify config handling
 - improve state handling
+- rework state handling
