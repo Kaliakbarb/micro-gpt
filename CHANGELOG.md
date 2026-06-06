@@ -14,3 +14,4 @@
 - simplify config handling
 - improve state handling
 - rework state handling
+- refine docs wording
