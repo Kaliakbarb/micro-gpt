@@ -10,3 +10,4 @@
 - refine output formatting
 - rework hyperparameters
 - clean up validation
+- improve hyperparameters
