@@ -12,3 +12,4 @@
 - clean up validation
 - improve hyperparameters
 - simplify config handling
+- improve state handling
