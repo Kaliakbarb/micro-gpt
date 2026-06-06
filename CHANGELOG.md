@@ -11,3 +11,4 @@
 - rework hyperparameters
 - clean up validation
 - improve hyperparameters
+- simplify config handling
