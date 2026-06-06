@@ -10,3 +10,4 @@
 - [ ] better error messages
 - [ ] try a deeper net
 - [ ] publish a small demo
+- [ ] add a CI workflow
