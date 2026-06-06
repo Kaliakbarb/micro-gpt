@@ -11,3 +11,4 @@
 - [ ] try a deeper net
 - [ ] publish a small demo
 - [ ] add a CI workflow
+- [ ] add tests
