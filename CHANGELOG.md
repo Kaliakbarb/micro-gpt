@@ -16,3 +16,4 @@
 - rework state handling
 - refine docs wording
 - clean up hyperparameters
+- adjust state handling
