@@ -15,3 +15,4 @@
 - improve state handling
 - rework state handling
 - refine docs wording
+- clean up hyperparameters
