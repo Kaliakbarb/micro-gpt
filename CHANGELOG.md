@@ -17,3 +17,4 @@
 - refine docs wording
 - clean up hyperparameters
 - adjust state handling
+- tweak config handling
