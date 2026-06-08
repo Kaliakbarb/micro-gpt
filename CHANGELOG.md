@@ -18,3 +18,4 @@
 - clean up hyperparameters
 - adjust state handling
 - tweak config handling
+- improve output formatting
