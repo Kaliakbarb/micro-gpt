@@ -19,3 +19,4 @@
 - adjust state handling
 - tweak config handling
 - improve output formatting
+- rework config handling
