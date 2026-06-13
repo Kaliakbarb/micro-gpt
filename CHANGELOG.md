@@ -20,3 +20,4 @@
 - tweak config handling
 - improve output formatting
 - rework config handling
+- clean up state handling
