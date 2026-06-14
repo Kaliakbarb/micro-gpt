@@ -15,3 +15,4 @@
 - [ ] try a second attention head
 - [ ] sweep learning rates
 - [ ] support a config file
+- [ ] add examples to the readme
