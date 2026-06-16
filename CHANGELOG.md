@@ -24,3 +24,4 @@
 - tweak main loop
 - tweak state handling
 - rework error handling
+- tweak input parsing
