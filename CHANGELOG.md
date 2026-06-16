@@ -23,3 +23,4 @@
 - clean up state handling
 - tweak main loop
 - tweak state handling
+- rework error handling
