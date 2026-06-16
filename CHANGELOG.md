@@ -22,3 +22,4 @@
 - rework config handling
 - clean up state handling
 - tweak main loop
+- tweak state handling
