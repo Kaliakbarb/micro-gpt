@@ -11,3 +11,4 @@
 - normalization details matter way more than expected
 - tried a bigger hidden layer, no gain past 64 units
 - learning rate 3e-3 is the sweet spot for adam here
+- seeded runs to make results reproducible
