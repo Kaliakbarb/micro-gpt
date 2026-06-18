@@ -25,3 +25,4 @@
 - tweak state handling
 - rework error handling
 - tweak input parsing
+- fix error handling
