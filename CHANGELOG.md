@@ -28,3 +28,4 @@
 - fix error handling
 - polish edge case handling
 - refine error handling
+- clean up main loop
