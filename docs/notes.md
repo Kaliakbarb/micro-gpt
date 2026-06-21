@@ -12,3 +12,4 @@
 - tried a bigger hidden layer, no gain past 64 units
 - learning rate 3e-3 is the sweet spot for adam here
 - seeded runs to make results reproducible
+- sketched v2 of the interface on paper
