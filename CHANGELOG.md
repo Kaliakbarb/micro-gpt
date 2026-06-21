@@ -30,3 +30,4 @@
 - refine error handling
 - clean up main loop
 - improve main loop
+- refine validation
