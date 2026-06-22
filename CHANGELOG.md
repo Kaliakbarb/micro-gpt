@@ -31,3 +31,4 @@
 - clean up main loop
 - improve main loop
 - refine validation
+- tighten docs wording
