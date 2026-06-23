@@ -32,3 +32,4 @@
 - improve main loop
 - refine validation
 - tighten docs wording
+- tighten state handling
