@@ -21,3 +21,4 @@
 - [ ] add plots of the training curve
 - [ ] add colors to output
 - [ ] better error messages
+- [ ] try a deeper net
