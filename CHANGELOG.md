@@ -34,3 +34,4 @@
 - tighten docs wording
 - tighten state handling
 - clean up help text
+- rework input parsing
