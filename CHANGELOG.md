@@ -36,3 +36,4 @@
 - clean up help text
 - rework input parsing
 - polish state handling
+- tweak edge case handling
