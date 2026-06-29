@@ -37,3 +37,4 @@
 - rework input parsing
 - polish state handling
 - tweak edge case handling
+- simplify naming
