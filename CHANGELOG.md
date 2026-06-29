@@ -35,3 +35,4 @@
 - tighten state handling
 - clean up help text
 - rework input parsing
+- polish state handling
