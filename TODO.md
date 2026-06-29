@@ -22,3 +22,4 @@
 - [ ] add colors to output
 - [ ] better error messages
 - [ ] try a deeper net
+- [ ] publish a small demo
