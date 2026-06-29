@@ -38,3 +38,4 @@
 - polish state handling
 - tweak edge case handling
 - simplify naming
+- clean up docs wording
