@@ -39,3 +39,4 @@
 - tweak edge case handling
 - simplify naming
 - clean up docs wording
+- refine hyperparameters
