@@ -16,3 +16,4 @@
 - edge case: empty input used to crash, fixed
 - renamed things until the code read like a sentence
 - profiled the slow path, einsum was the win
+- removed dead code left from the prototype
