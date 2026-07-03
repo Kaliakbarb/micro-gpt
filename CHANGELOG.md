@@ -40,3 +40,4 @@
 - simplify naming
 - clean up docs wording
 - refine hyperparameters
+- polish logging
