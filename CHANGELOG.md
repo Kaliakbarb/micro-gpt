@@ -41,3 +41,4 @@
 - clean up docs wording
 - refine hyperparameters
 - polish logging
+- tighten validation
