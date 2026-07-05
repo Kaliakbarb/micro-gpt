@@ -42,3 +42,4 @@
 - refine hyperparameters
 - polish logging
 - tighten validation
+- rework help text
