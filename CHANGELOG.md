@@ -43,3 +43,4 @@
 - polish logging
 - tighten validation
 - rework help text
+- simplify input parsing
