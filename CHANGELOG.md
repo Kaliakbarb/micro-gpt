@@ -44,3 +44,4 @@
 - tighten validation
 - rework help text
 - simplify input parsing
+- refine help text
