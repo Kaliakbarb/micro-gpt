@@ -45,3 +45,4 @@
 - rework help text
 - simplify input parsing
 - refine help text
+- rework main loop
