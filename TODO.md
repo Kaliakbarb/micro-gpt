@@ -26,3 +26,4 @@
 - [ ] add a CI workflow
 - [ ] add tests
 - [ ] try a second attention head
+- [ ] sweep learning rates
