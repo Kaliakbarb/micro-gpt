@@ -48,3 +48,4 @@
 - rework main loop
 - adjust docs wording
 - polish output formatting
+- simplify edge case handling
