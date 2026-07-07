@@ -49,3 +49,4 @@
 - adjust docs wording
 - polish output formatting
 - simplify edge case handling
+- improve logging
