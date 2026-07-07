@@ -46,3 +46,4 @@
 - simplify input parsing
 - refine help text
 - rework main loop
+- adjust docs wording
